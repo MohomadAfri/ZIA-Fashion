@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All | ZIA Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=2000&auto=format&fit=crop">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ZIA<span>FASHION</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle-btn" id="search-toggle" aria-label="Open search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="auth.html"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+                <a href="#" class="mobile-toggle"><i class="fa-solid fa-bars"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Header -->
+    <header style="padding: 180px 0 80px; background: linear-gradient(rgba(5,5,5,0.7), rgba(5,5,5,0.9)), url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-position: center; text-align: center; border-bottom: 1px solid var(--glass-border);">
+        <div class="container">
+            <h1 style="font-size: 3.5rem; margin-bottom: 1rem; text-shadow: 0 10px 30px rgba(0,0,0,0.8);">Shop <span id="category-title">All</span></h1>
+            <p style="color: var(--text-muted); font-size: 1.1rem;">Crafting the future of urban functionalism.</p>
+        </div>
+    </header>
+
+    <!-- Products Page Content -->
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; flex-wrap: wrap; gap: 20px;">
+                <div class="filters" style="display: flex; gap: 15px;">
+                    <a href="products.html" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.8rem;">All</a>
+                    <a href="products.html?category=Men" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.8rem;">Men</a>
+                    <a href="products.html?category=Women" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.8rem;">Women</a>
+                    <a href="products.html?category=Shoes" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.8rem;">Shoes</a>
+                </div>
+                <div class="search-box" style="position: relative;">
+                    <input type="text" id="search-input" placeholder="Search products..." style="background: var(--glass-white); border: 1px solid var(--glass-border); color: white; padding: 10px 15px 10px 40px; border-radius: 4px; outline: none; width: 300px;">
+                    <i class="fa-solid fa-magnifying-glass" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none;"></i>
+                    <div id="search-suggestions" class="search-suggestions"></div>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="products-grid">
+                <!-- Loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>ZIA<span>FASHION</span></h2>
+                    <p style="color: var(--text-muted);">Merging utility with high fashion. The future of apparel is
+                        here.</p>
+                    <div class="social-links" style="margin-top: 20px; display: flex; gap: 15px; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html?category=Men">Men's Wear</a></li>
+                        <li><a href="products.html?category=Women">Women's Wear</a></li>
+                        <li><a href="products.html?category=Shoes">Footwear</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="cart.html">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZIA Fashion. All rights reserved. Designed for the Future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+        <div class="search-overlay-inner">
+            <p class="search-overlay-label">Search ZIA Fashion</p>
+            <div class="search-overlay-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="overlay-search-input" placeholder="Type to search..." autocomplete="off">
+                <button class="search-overlay-close" id="search-close" aria-label="Close search"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-overlay-results" id="overlay-results"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | ZIA Fashion</title>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ZIA<span>FASHION</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle-btn" id="search-toggle" aria-label="Open search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="auth.html"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+                <a href="#" class="mobile-toggle"><i class="fa-solid fa-bars"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Content -->
+    <section class="cart-section">
+        <div class="container">
+            <h1 class="section-title">Your <span>Cart</span></h1>
+            
+            <div id="cart-container">
+                <!-- If cart is empty -->
+                <div id="empty-cart" style="text-align: center; display: none;">
+                    <i class="fa-solid fa-bag-shopping" style="font-size: 5rem; color: var(--glass-border); margin-bottom: 2rem;"></i>
+                    <h2>Your cart is currently empty.</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Explore our collections and find your style.</p>
+                    <a href="products.html" class="btn btn-primary">Start Shopping</a>
+                </div>
+
+                <!-- Cart table -->
+                <div id="cart-content" style="display: none;">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Subtotal</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-items">
+                            <!-- Items loaded via JS -->
+                        </tbody>
+                    </table>
+
+                    <div class="cart-summary">
+                        <h3 style="margin-bottom: 20px;">Order Summary</h3>
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="subtotal-price">$0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span style="color: var(--primary);">FREE</span>
+                        </div>
+                        <div class="summary-total">
+                            <span>Total</span>
+                            <span id="total-price">$0.00</span>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 30px;">Proceed to Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer same as index -->
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>ZIA<span>FASHION</span></h2>
+                    <p style="color: var(--text-muted);">Merging utility with high fashion. The future of apparel is
+                        here.</p>
+                    <div class="social-links" style="margin-top: 20px; display: flex; gap: 15px; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html?category=Men">Men's Wear</a></li>
+                        <li><a href="products.html?category=Women">Women's Wear</a></li>
+                        <li><a href="products.html?category=Shoes">Footwear</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="cart.html">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZIA Fashion. All rights reserved. Designed for the Future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+        <div class="search-overlay-inner">
+            <p class="search-overlay-label">Search ZIA Fashion</p>
+            <div class="search-overlay-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="overlay-search-input" placeholder="Type to search..." autocomplete="off">
+                <button class="search-overlay-close" id="search-close" aria-label="Close search"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-overlay-results" id="overlay-results"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/cart.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

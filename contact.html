@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ZIA Fashion</title>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">ZIA<span>FASHION</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle-btn" id="search-toggle" aria-label="Open search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="auth.html"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+                <a href="#" class="mobile-toggle"><i class="fa-solid fa-bars"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Content -->
+    <section style="padding: 150px 0 100px;">
+        <div class="container">
+            <h1 class="section-title">Get In <span>Touch</span></h1>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 40px;">
+                <!-- Contact Info -->
+                <div>
+                    <h2 style="margin-bottom: 25px;">CONNECT WITH THE FUTURE</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 40px; line-height: 1.8;">Our support team is
+                        available 24/7 to assist with your technical apparel needs and order inquiries.</p>
+
+                    <div style="display: flex; flex-direction: column; gap: 30px;">
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <div
+                                style="width: 50px; height: 50px; background: var(--glass-white); border: 1px solid var(--glass-border); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 5px;">Headquarters</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">2049 Neon Plaza, Sector 7,
+                                    Neo-Tokyo</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <div
+                                style="width: 50px; height: 50px; background: var(--glass-white); border: 1px solid var(--glass-border); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 5px;">Email Support</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">nexus@ziafashion.com</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <div
+                                style="width: 50px; height: 50px; background: var(--glass-white); border: 1px solid var(--glass-border); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 5px;">Voice Link</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">+81 (03) 5780-XXXX</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div
+                    style="background: var(--bg-card); padding: 40px; border-radius: 12px; border: 1px solid var(--glass-border);">
+                    <form id="contact-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                            <div>
+                                <label
+                                    style="display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Name</label>
+                                <input type="text" required
+                                    style="width: 100%; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; padding: 12px; border-radius: 4px; outline: none;">
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Email</label>
+                                <input type="email" required
+                                    style="width: 100%; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; padding: 12px; border-radius: 4px; outline: none;">
+                            </div>
+                        </div>
+                        <div style="margin-bottom: 20px;">
+                            <label
+                                style="display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Subject</label>
+                            <input type="text"
+                                style="width: 100%; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; padding: 12px; border-radius: 4px; outline: none;">
+                        </div>
+                        <div style="margin-bottom: 30px;">
+                            <label
+                                style="display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Message</label>
+                            <textarea rows="6" required
+                                style="width: 100%; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; padding: 12px; border-radius: 4px; outline: none;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Transmit Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>ZIA<span>FASHION</span></h2>
+                    <p style="color: var(--text-muted);">Merging utility with high fashion. The future of apparel is
+                        here.</p>
+                    <div class="social-links" style="margin-top: 20px; display: flex; gap: 15px; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html?category=Men">Men's Wear</a></li>
+                        <li><a href="products.html?category=Women">Women's Wear</a></li>
+                        <li><a href="products.html?category=Shoes">Footwear</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="cart.html">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZIA Fashion. All rights reserved. Designed for the Future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+        <div class="search-overlay-inner">
+            <p class="search-overlay-label">Search ZIA Fashion</p>
+            <div class="search-overlay-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="overlay-search-input" placeholder="Type to search..." autocomplete="off">
+                <button class="search-overlay-close" id="search-close" aria-label="Close search"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-overlay-results" id="overlay-results"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Signal Received! We will respond shortly via your encrypted link.');
+            e.target.reset();
+        });
+    </script>
+</body>
+
+</html>

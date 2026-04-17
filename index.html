@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZIA Fashion | Premium Techwear & Streetwear</title>
+    <meta name="description"
+        content="Discover the future of fashion at ZIA. Explore our premium collection of dark-themed techwear and modern streetwear.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1539651044670-315229da9d2f?q=80&w=2000&auto=format&fit=crop">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ZIA<span>FASHION</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="search-toggle-btn" id="search-toggle" aria-label="Open search"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="auth.html"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+                <a href="#" class="mobile-toggle"><i class="fa-solid fa-bars"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h4>New Collection 2026</h4>
+                <h1>EVOLVE YOUR STYLE</h1>
+                <p>Experience the intersection of high-performance techwear and premium urban aesthetics. Built for the
+                    modern nomad.</p>
+                <div class="hero-btns">
+                    <a href="products.html" class="btn btn-primary">Shop Now</a>
+                    <a href="#featured" class="btn btn-outline" style="margin-left: 15px;">View Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by <span>Category</span></h2>
+            <div class="cat-grid">
+                <a href="products.html?category=Men" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1550246140-5119ae4790b8?q=80&w=600&auto=format&fit=crop"
+                        loading="lazy" alt="Men's Collection">
+                    <div class="cat-overlay">
+                        <h3>Men</h3>
+                        <p>Modern Techwear</p>
+                    </div>
+                </a>
+                <a href="products.html?category=Women" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=600&auto=format&fit=crop"
+                        loading="lazy" alt="Women's Collection">
+                    <div class="cat-overlay">
+                        <h3>Women</h3>
+                        <p>Street Elegance</p>
+                    </div>
+                </a>
+                <a href="products.html?category=Shoes" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop"
+                        loading="lazy" alt="Shoes">
+                    <div class="cat-overlay">
+                        <h3>Shoes</h3>
+                        <p>Performance Footwear</p>
+                    </div>
+                </a>
+                <a href="products.html?category=Accessories" class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=600&auto=format&fit=crop"
+                        loading="lazy" alt="Accessories">
+                    <div class="cat-overlay">
+                        <h3>Accessories</h3>
+                        <p>Cyber Essentials</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Drops</span></h2>
+            <div class="featured-filters filters"
+                style="text-align: center; margin-bottom: 40px; display: flex; justify-content: center; gap: 15px;">
+                <button class="btn btn-primary" data-featured-cat="all">All</button>
+                <button class="btn btn-outline" data-featured-cat="Men">Men</button>
+                <button class="btn btn-outline" data-featured-cat="Women">Women</button>
+                <button class="btn btn-outline" data-featured-cat="Shoes">Shoes</button>
+            </div>
+            <div class="product-grid" id="featured-products">
+                <!-- Products will be loaded by JS -->
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="products.html" class="btn btn-outline">Explore All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo"
+        style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1400&auto=format&fit=crop'); background-size: cover; background-attachment: fixed; padding: 120px 0; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 3rem; font-weight: 800; margin-bottom: 1rem;">GET 20% OFF</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem; color: var(--text-muted);">Use code <span
+                    style="color: var(--primary); font-weight: 700;">CYBER20</span> on your first order.</p>
+            <a href="products.html" class="btn btn-primary">Claim Discount</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>ZIA<span>FASHION</span></h2>
+                    <p style="color: var(--text-muted);">Merging utility with high fashion. The future of apparel is
+                        here.</p>
+                    <div class="social-links" style="margin-top: 20px; display: flex; gap: 15px; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html?category=Men">Men's Wear</a></li>
+                        <li><a href="products.html?category=Women">Women's Wear</a></li>
+                        <li><a href="products.html?category=Shoes">Footwear</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="cart.html">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZIA Fashion. All rights reserved. Designed for the Future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+        <div class="search-overlay-inner">
+            <p class="search-overlay-label">Search ZIA Fashion</p>
+            <div class="search-overlay-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="overlay-search-input" placeholder="Type to search..." autocomplete="off">
+                <button class="search-overlay-close" id="search-close" aria-label="Close search"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-overlay-results" id="overlay-results"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

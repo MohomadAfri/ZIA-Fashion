@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | ZIA Fashion</title>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body, html {
+            min-height: 100%;
+            margin: 0;
+        }
+
+        .auth-wrapper {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(5, 5, 5, 0.8), rgba(5, 5, 5, 0.9)), 
+                        url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        .auth-card {
+            background: rgba(13, 13, 18, 0.6);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            padding: 30px 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+            max-width: 420px;
+            box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.8);
+            animation: fadeIn 0.8s ease-out;
+            position: relative;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .back-home {
+            position: absolute;
+            top: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s;
+            white-space: nowrap;
+        }
+
+        .back-home:hover {
+            color: var(--primary);
+        }
+
+        .auth-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 5px;
+            background: linear-gradient(to right, #fff, var(--primary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .auth-toggle-box {
+            display: flex;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 5px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            margin-bottom: 25px;
+        }
+
+        .auth-toggle-btn {
+            flex: 1;
+            padding: 10px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            color: var(--text-muted);
+            background: transparent;
+        }
+
+        .auth-toggle-btn.active {
+            background: var(--primary);
+            color: #000;
+            box-shadow: 0 4px 15px var(--primary-glow);
+        }
+
+        .input-group {
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+            margin-left: 2px;
+        }
+
+        .input-group input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--glass-border);
+            color: white;
+            padding: 12px 16px;
+            border-radius: 10px;
+            outline: none;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .input-group input:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.06);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.1);
+        }
+
+        .social-btn {
+            width: 42px;
+            height: 42px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            color: white;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-2px);
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> Back to Store</a>
+            
+            <div style="margin-bottom: 20px; text-align: center;">
+                <h2 id="auth-title" class="auth-title">WELCOME BACK</h2>
+                <p id="auth-subtitle" style="color: var(--text-muted); font-size: 0.8rem;">Access your secure ZIA profile.</p>
+            </div>
+
+            <div class="auth-toggle-box">
+                <button id="toggle-login" class="auth-toggle-btn active">LOGIN</button>
+                <button id="toggle-register" class="auth-toggle-btn">REGISTER</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" required placeholder="name@nexus.com">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" required placeholder="••••••••">
+                    <div style="text-align: right; margin-top: 8px;">
+                        <a href="#" style="font-size: 0.75rem; color: var(--primary);">Forgot?</a>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; border-radius: 10px; margin-top: 5px; font-weight: 700;">SIGN IN</button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" style="display: none;">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" required placeholder="Neo">
+                </div>
+                <div class="input-group">
+                    <label>Email ID</label>
+                    <input type="email" required placeholder="neo@nexus.com">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" required placeholder="••••••••">
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <input type="checkbox" required id="terms" style="accent-color: var(--primary); cursor: pointer;">
+                    <label for="terms" style="font-size: 0.75rem; color: var(--text-muted); cursor: pointer;">Agree to Terms</label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; border-radius: 10px; font-weight: 700;">JOIN ZIA</button>
+            </form>
+
+            <div style="margin-top: 25px; text-align: center;">
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                    <div style="flex: 1; height: 1px; background: rgba(255, 255, 255, 0.1);"></div>
+                    <span style="font-size: 0.65rem; color: var(--text-muted); text-transform: uppercase;">CONNECT WITH</span>
+                    <div style="flex: 1; height: 1px; background: rgba(255, 255, 255, 0.1);"></div>
+                </div>
+                <div style="display: flex; gap: 15px; justify-content: center;">
+                    <button class="social-btn"><i class="fa-brands fa-google"></i></button>
+                    <button class="social-btn"><i class="fa-brands fa-apple"></i></button>
+                    <button class="social-btn"><i class="fa-brands fa-facebook-f"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const loginBtn = document.getElementById('toggle-login');
+        const registerBtn = document.getElementById('toggle-register');
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+        const authTitle = document.getElementById('auth-title');
+        const authSubtitle = document.getElementById('auth-subtitle');
+
+        loginBtn.addEventListener('click', () => {
+            loginForm.style.display = 'block';
+            registerForm.style.display = 'none';
+            loginBtn.classList.add('active');
+            registerBtn.classList.remove('active');
+            authTitle.textContent = 'WELCOME BACK';
+            authSubtitle.textContent = 'Access your secure ZIA profile.';
+        });
+
+        registerBtn.addEventListener('click', () => {
+            loginForm.style.display = 'none';
+            registerForm.style.display = 'block';
+            registerBtn.classList.add('active');
+            loginBtn.classList.remove('active');
+            authTitle.textContent = 'JOIN THE FUTURE';
+            authSubtitle.textContent = 'Initialize your ZIA identity.';
+        });
+
+        [loginForm, registerForm].forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Authentication successful!');
+                window.location.href = 'index.html';
+            });
+        });
+    </script>
+</body>
+</html>

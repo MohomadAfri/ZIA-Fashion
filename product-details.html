@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | ZIA Fashion</title>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ZIA<span>FASHION</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle-btn" id="search-toggle" aria-label="Open search"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="auth.html"><i class="fa-solid fa-user"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+                <a href="#" class="mobile-toggle"><i class="fa-solid fa-bars"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section style="padding: 150px 0 100px;">
+        <div class="container" id="product-detail-container">
+            <!-- Loaded via JS -->
+            <div style="display: flex; gap: 50px; flex-wrap: wrap;" class="detail-flex">
+                <div style="flex: 1; min-width: 300px;">
+                    <div id="p-image"
+                        style="background: var(--bg-card); border-radius: 12px; overflow: hidden; max-height: 600px; border: 1px solid var(--glass-border);">
+                        <img src="" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h4 id="p-category"
+                        style="color: var(--primary); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;">
+                        CATEGORY</h4>
+                    <h1 id="p-name" style="font-size: 3.5rem; margin-bottom: 1rem;">Product Name</h1>
+                    <p id="p-price"
+                        style="font-size: 2rem; font-weight: 700; color: var(--primary); margin-bottom: 2rem;">$0.00</p>
+                    <p id="p-desc"
+                        style="color: var(--text-muted); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2.5rem;">
+                        Description goes here...
+                    </p>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="margin-bottom: 15px;">SELECT SIZE</h4>
+                        <div style="display: flex; gap: 10px;">
+                            <button class="btn btn-outline" style="padding: 10px 20px;">S</button>
+                            <button class="btn btn-outline" style="padding: 10px 20px;">M</button>
+                            <button class="btn btn-outline" style="padding: 10px 20px;">L</button>
+                            <button class="btn btn-outline" style="padding: 10px 20px;">XL</button>
+                        </div>
+                    </div>
+
+                    <button id="add-to-cart-btn" class="btn btn-primary"
+                        style="padding: 15px 40px; font-size: 1rem; width: 100%;">Add to Cart</button>
+
+                    <div
+                        style="margin-top: 30px; border-top: 1px solid var(--glass-border); padding-top: 20px; display: flex; gap: 30px; font-size: 0.9rem; color: var(--text-muted);">
+                        <span><i class="fa-solid fa-truck-fast" style="color: var(--primary);"></i> Free Shipping</span>
+                        <span><i class="fa-solid fa-rotate-left" style="color: var(--primary);"></i> 30-Day
+                            Returns</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="featured" style="background: var(--bg-dark);">
+        <div class="container">
+            <h2 class="section-title">You May <span>Also Like</span></h2>
+            <div class="product-grid" id="related-products">
+                <!-- Loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews"
+        style="padding: 80px 0; background: var(--bg-card); border-top: 1px solid var(--glass-border);">
+        <div class="container">
+            <h2 class="section-title">Customer <span>Reviews</span></h2>
+            <div id="reviews-list"
+                style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 25px;">
+                <!-- Loaded via JS -->
+                <p id="no-reviews"
+                    style="color: var(--text-muted); text-align: center; grid-column: 1/-1; display: none;">No reviews
+                    yet for this product. Be the first to share your thoughts!</p>
+            </div>
+
+            <!-- Dummy Review Form -->
+            <div
+                style="margin-top: 60px; max-width: 600px; margin-inline: auto; background: var(--bg-dark); padding: 40px; border-radius: 12px; border: 1px solid var(--glass-border);">
+                <h3 style="margin-bottom: 20px;">Leave a Review</h3>
+                <form id="review-form">
+                    <div style="margin-bottom: 20px;">
+                        <label
+                            style="display: block; margin-bottom: 10px; font-size: 0.9rem; color: var(--text-muted);">Rating</label>
+                        <div id="star-input" style="font-size: 1.5rem; color: var(--primary); cursor: pointer;">
+                            <i class="fa-regular fa-star" data-rating="1"></i>
+                            <i class="fa-regular fa-star" data-rating="2"></i>
+                            <i class="fa-regular fa-star" data-rating="3"></i>
+                            <i class="fa-regular fa-star" data-rating="4"></i>
+                            <i class="fa-regular fa-star" data-rating="5"></i>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label
+                            style="display: block; margin-bottom: 10px; font-size: 0.9rem; color: var(--text-muted);">Comment</label>
+                        <textarea rows="4" placeholder="Write your thoughts..."
+                            style="width: 100%; background: var(--glass-white); border: 1px solid var(--glass-border); color: white; padding: 15px; border-radius: 8px; outline: none;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Post Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>ZIA<span>FASHION</span></h2>
+                    <p style="color: var(--text-muted);">Merging utility with high fashion. The future of apparel is
+                        here.</p>
+                    <div class="social-links" style="margin-top: 20px; display: flex; gap: 15px; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html?category=Men">Men's Wear</a></li>
+                        <li><a href="products.html?category=Women">Women's Wear</a></li>
+                        <li><a href="products.html?category=Shoes">Footwear</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Journal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="cart.html">Shipping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZIA Fashion. All rights reserved. Designed for the Future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Search Overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+        <div class="search-overlay-inner">
+            <p class="search-overlay-label">Search ZIA Fashion</p>
+            <div class="search-overlay-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="overlay-search-input" placeholder="Type to search..." autocomplete="off">
+                <button class="search-overlay-close" id="search-close" aria-label="Close search"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-overlay-results" id="overlay-results"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/details.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
